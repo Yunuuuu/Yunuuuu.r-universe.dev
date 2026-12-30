@@ -10,10 +10,5 @@
     {
         "package": "BPCellsArray",
         "url": "https://github.com/Yunuuuu/BPCellsArray"
-    },
-    {
-        "package": "padjust",
-        "url": "https://github.com/Yunuuuu/padjust",
-        "subdir": "r"
     }
 ]
